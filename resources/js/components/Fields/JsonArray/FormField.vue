@@ -27,7 +27,7 @@
                     @change="() => update(row.attribute, index)"
                 />
 
-                <div class="mt-1 md:mt-0 pb-5 px-6 md:px-8 md:py-5">
+                <div class="mt-1 md:mt-0 pb-5 px-6 md:px-8 md:py-5" v-if="!field.readonly">
                     <DangerButton @click="() => deleteRow(index)" type="button">
                         <Icon type="trash" />
                     </DangerButton>
@@ -37,6 +37,7 @@
             <div
                 class="px-6 md:px-8 md:mt-0 cursor-pointer md:py-5 border-2 font-bold border-dashed border-gray-200 dark:border-gray-700 hover:border-primary-500 rounded-lg"
                 @click="addRow"
+                v-if="!field.readonly"
             >
                 <Icon type="plus-circle" class="mr-2" />
 
