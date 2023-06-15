@@ -71,7 +71,6 @@ export default {
     },
 
     mounted() {
-        console.log('mounted', this.field.readonly);
     },
     data: () => ({
         value: [],
