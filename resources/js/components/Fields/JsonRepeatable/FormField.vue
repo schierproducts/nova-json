@@ -34,7 +34,7 @@
                     "
                 />
 
-                <div class="mt-1 md:mt-0 pb-5 px-6 md:px-8 md:py-5">
+                <div class="mt-1 md:mt-0 pb-5 px-6 md:px-8 md:py-5" v-if="!field.readonly">
                     <DangerButton @click="() => deleteRow(index)" type="button">
                         <Icon type="trash" />
                     </DangerButton>
@@ -43,11 +43,13 @@
 
             <div
                 class="px-6 md:px-8 md:mt-0 cursor-pointer md:py-5 border-2 font-bold border-dashed border-gray-200 dark:border-gray-700 hover:border-primary-500 rounded-lg"
+                v-if="!field.readonly"
                 @click="addRow"
             >
-                <Icon type="plus-circle" class="mr-2" />
-
-                Add Row
+                <template >
+                    <Icon type="plus-circle" class="mr-2"  />
+                    Add Row
+                </template>
             </div>
         </template>
     </DefaultField>
@@ -68,6 +70,9 @@ export default {
         ...mapProps(["resourceName", "resourceId", "field"]),
     },
 
+    mounted() {
+        console.log('mounted', this.field.readonly);
+    },
     data: () => ({
         value: [],
         rows: [],

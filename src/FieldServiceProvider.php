@@ -1,6 +1,6 @@
 <?php
 
-namespace Stepanenko3\NovaJson;
+namespace SchierProducts\NovaJson;
 
 use Illuminate\Support\ServiceProvider;
 use Laravel\Nova\Events\ServingNova;

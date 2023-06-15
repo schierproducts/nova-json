@@ -1,9 +1,5 @@
 # Nova JSON Field
 
-[![Latest Version on Packagist](https://img.shields.io/packagist/v/stepanenko3/nova-json.svg?style=flat-square)](https://packagist.org/packages/stepanenko3/nova-json)
-[![Total Downloads](https://img.shields.io/packagist/dt/stepanenko3/nova-json.svg?style=flat-square)](https://packagist.org/packages/stepanenko3/nova-json)
-[![License](https://poser.pugx.org/stepanenko3/nova-json/license)](https://packagist.org/packages/stepanenko3/nova-json)
-
 ![screenshot of field](screenshots/field.png)
 
 ## Description
@@ -22,18 +18,12 @@ The `JSON` field wrapper allows you to specify multiple fields which will be res
 - `php: >=8.0`
 - `laravel/nova: ^4.0`
 
-## Installation
-
-```bash
-# Install the package
-composer require stepanenko3/nova-json
-```
 
 ## Usage
 
 ```php
-use Stepanenko3\NovaJson\Fields\JsonArray;
-use Stepanenko3\NovaJson\Fields\JsonRepeatable;
+use SchierProducts\NovaJson\Fields\JsonArray;
+use SchierProducts\NovaJson\Fields\JsonRepeatable;
 ...
 
 JsonArray::make('Mails', 'mails->main')
@@ -87,8 +77,8 @@ JsonRepeatable::make('Mails For Countries', 'mails->countries')
 ## The Big Example
 
 ```php
-use Stepanenko3\NovaJson\Fields\JsonArray;
-use Stepanenko3\NovaJson\Fields\JsonRepeatable;
+use SchierProducts\NovaJson\Fields\JsonArray;
+use SchierProducts\NovaJson\Fields\JsonRepeatable;
 ...
 
 new Tabs('JSON', [
@@ -390,9 +380,7 @@ new Tabs('JSON', [
 ![screenshot of field](screenshots/field-index.png)
 ![screenshot of field](screenshots/field-mobile.png)
 
-## Credits
 
-- [Artem Stepanenko](https://github.com/stepanenko3)
 
 ## Contributing
 
