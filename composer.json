@@ -1,5 +1,5 @@
 {
-    "version": "4.0.0",
+    "version": "1.1.0",
     "name": "schierproducts/nova-json",
     "description": "Nova json field to spread a json column throughout multiple fields.",
     "type": "package",
@@ -17,12 +17,12 @@
     ],
     "require": {
         "php": ">=8.0",
-        "laravel/nova": "^4.0"
+        "laravel/nova": "^4.0|^5.0"
     },
     "repositories": [
         {
             "type": "composer",
-            "url": "https://laravel-nova.site"
+            "url": "https://nova.laravel.com"
         }
     ],
     "autoload": {
