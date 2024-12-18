@@ -23,12 +23,12 @@ class JsonRepeatable extends Field
         return $this;
     }
 
-    protected function resolveAttribute($resource, $attribute)
+    protected function resolveAttribute($resource, string $attribute): mixed
     {
         return Util::value(data_get($resource, str_replace('->', '.', $attribute)));
     }
 
-    public function fill(NovaRequest $request, $model)
+    public function fill(NovaRequest $request, object $model): void
     {
         $model->{$this->attribute} = null;
 
@@ -44,7 +44,7 @@ class JsonRepeatable extends Field
         }
     }
 
-    public function getRules(NovaRequest $request)
+    public function getRules(NovaRequest $request): array
     {
         $rules = [
             $this->attribute => is_callable($this->rules) ? call_user_func($this->rules, $request) : $this->rules,
