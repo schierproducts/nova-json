@@ -21,6 +21,8 @@ The `JSON` field wrapper allows you to specify multiple fields which will be res
 
 ## Usage
 
+This packages is installed using the Schier's private Composer package manager. Find the download details at https://packages.schierproducts.com/#schierproducts/nova-json 
+
 ```php
 use SchierProducts\NovaJson\Fields\JsonArray;
 use SchierProducts\NovaJson\Fields\JsonRepeatable;
